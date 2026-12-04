@@ -71,7 +71,7 @@ plan:
   `check:` steps, and the embedded `skill:` entity.
 - `.github/workflows/deploy.yml` — builds the pinned charly and runs
   `charly box validate` on the manifest (the merge gate).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
